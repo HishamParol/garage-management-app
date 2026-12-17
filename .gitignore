@@ -1,0 +1,12 @@
+# Virtual environment
+envburkin/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local database & config (remove these lines only if you want them on GitHub)
+burkin_auto.db
+
+
+# Windows executable

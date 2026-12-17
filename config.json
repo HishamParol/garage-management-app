@@ -1,0 +1,19 @@
+{
+  "garage_name": "BURKIN AUTOMOTIVE",
+  "garage_name_first": "BURKIN ",
+  "garage_name_last": "AUTOMOTIVE",
+  "garage_tagline": "DRIVEN BY TRUST",
+  "app_name": "Garage Management System",
+  "app_icon":"🔧",
+  "page_layout": "wide",
+  "initial_sidebar_state": "expanded",
+  "logo_path":"static/logo.png",
+  "logo_width": 150,
+  "font_family": "Montserrat",
+  "database": {
+    "host": "localhost",
+    "port": 5432,
+    "name": "app_db"
+  },
+  "allowed_hosts": ["127.0.0.1", "localhost"]
+}

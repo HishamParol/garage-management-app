@@ -1,0 +1,35 @@
+burkin_auto/
+│
+├── main.py                         # Main navigation script
+├── requirements.txt
+├── burkin_auto.db
+│
+├── database/                     # Dedicated directory for database
+│   ├── database_helper.py
+│   ├── database_schema.py
+│   ├── database
+│
+├── functions/                     # Dedicated directory for helper logic
+│   ├── __init__.py                # Makes 'functions' a Python package
+│   ├── functions_dashboard.py
+│   ├── functions_job_cards.py
+│   ├── functions_inspection.py
+│   ├── functions_approvals.py
+│   ├── functions_parts.py
+│   ├── functions_workshop.py
+│   ├── functions_invoice.py
+│   ├── functions_data_management.py
+│   ├── functions_database_explorer.py
+│   └── functions_settings.py
+│
+└── pages/                         # UI views loaded by st.navigation
+    ├── dashboard.py
+    ├── job_cards.py
+    ├── inspection.py
+    ├── approvals.py
+    ├── parts_management.py
+    ├── workshop.py
+    ├── invoice.py
+    ├── data_management.py
+    ├── database_explorer.py
+    └── settings.py

@@ -1,0 +1,8 @@
+streamlit>=1.30.0
+reportlab
+altair
+pypdf
+fpdf2
+streamlit[pdf]
+deep-translator
+gTTS
